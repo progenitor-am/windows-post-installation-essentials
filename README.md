@@ -10,3 +10,4 @@ This list may also serve as a useful reference for anyone looking to build a cle
 - [1.1. Adobe Acrobat, AutoCAD 2026, Microsoft Office 2024](https://drive.google.com/drive/u/4/folders/1cTiJh9B_YipY2GoNYhGXDpKMfi4vqOM1)
 - [1.2. AutoCAD 2021](https://drive.google.com/drive/folders/1MNUQRz36mMk3z6yHTHX3JVAXi6jawx1S)
 - [1.3. VLC Player](https://www.videolan.org/vlc/)
+- [1.4. Winrar](https://www.win-rar.com/)
