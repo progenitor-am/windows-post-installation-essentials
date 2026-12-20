@@ -5,3 +5,5 @@ A curated list of essential and recommended applications to install after a fres
 Most applications listed are free and open-source, although some paid applications with free trial versions are also included. Rather than hosting or distributing software installers, this repository provides links to the applications' official websites, ensuring users can obtain them directly from their respective developers.
 
 This list may also serve as a useful reference for anyone looking to build a clean, productive, and functional Windows environment.
+
+-[Adobe Acrobat, AutoCAD 2026, Microsoft Office 2024](https://tinyurl.com/arrian-installer-01)
