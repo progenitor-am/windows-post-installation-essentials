@@ -12,5 +12,7 @@ This list may also serve as a useful reference for anyone looking to build a cle
 - [1.3. VLC Player](https://www.videolan.org/vlc/)
 - [1.4. Winrar](https://www.win-rar.com/)
 - [1.5. Qbittorent](https://www.qbittorrent.org/download)
+
 1.6.
 - [OBS Studio](https://obsproject.com/download)
+- [mp3 gain](https://mp3gain.sourceforge.net/download.php)
