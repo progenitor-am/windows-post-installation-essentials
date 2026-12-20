@@ -16,3 +16,4 @@ This list may also serve as a useful reference for anyone looking to build a cle
 1.6.
 - [OBS Studio](https://obsproject.com/download)
 - [mp3 gain](https://mp3gain.sourceforge.net/download.php)
+- [Breakaway Audio - Trial Version](https://github.com/progenitor-am/windows-post-installation-essentials/releases/tag/v1.0.0)
