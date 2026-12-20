@@ -1,2 +1,5 @@
-# windows-post-installation-essentials
 A curated list of essential and recommended applications to install after a fresh Windows installation. This repository serves as my personal reference for setting up a new Windows environment, featuring tools and utilities that I regularly use or recommend.
+
+Most applications listed are free and open-source, although some paid applications with free trial versions are also included. Rather than hosting or distributing software installers, this repository provides links to the applications' official websites, ensuring users can obtain them directly from their respective developers.
+
+This list may also serve as a useful reference for anyone looking to build a clean, productive, and functional Windows environment.
