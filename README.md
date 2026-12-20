@@ -6,4 +6,4 @@ Most applications listed are free and open-source, although some paid applicatio
 
 This list may also serve as a useful reference for anyone looking to build a clean, productive, and functional Windows environment.
 
--[Adobe Acrobat, AutoCAD 2026, Microsoft Office 2024](https://tinyurl.com/arrian-installer-01)
+- [Adobe Acrobat, AutoCAD 2026, Microsoft Office 2024](https://drive.google.com/drive/u/4/folders/1cTiJh9B_YipY2GoNYhGXDpKMfi4vqOM1)
